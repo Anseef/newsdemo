@@ -1,5 +1,24 @@
 [
   {
+    "id": 2612071026,
+    "icon": "🖥️",
+    "color": "#7C3AED",
+    "bg": "#F5F0FF",
+    "tag": "Counselling",
+    "title": "KEAM Registration 2027 (Soon): Date, How to Apply at cee.kerala.gov.in",
+    "date": "Recent Update",
+    "publishedAt": "2026-12-07",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&q=80",
+    "description": "Official announcement regarding KEAM Registration 2027 (Soon): Date, How to Apply at cee.kerala.gov.in. Students are advised to log into the official examination portal to verify their admission status, review cutoff schedules, and complete required procedures.",
+    "eligibility": "Qualified entrance exam candidates with valid Plus Two / Intermediate academic records.",
+    "applyLink": "",
+    "courses": [
+      "B.Tech",
+      "B.Pharm"
+    ],
+    "state": "Kerala"
+  },
+  {
     "id": 2612060919,
     "icon": "🖥️",
     "color": "#7C3AED",
