@@ -1,5 +1,24 @@
 [
   {
+    "id": 2612121565,
+    "icon": "🚨",
+    "color": "#DC2626",
+    "bg": "#FFF0F0",
+    "tag": "Urgent Alert",
+    "title": "KCET BPharm Admit Card 2026 (Out on Aug 13): Check Hall Ticket Date & Steps to Download",
+    "date": "Recent Update",
+    "publishedAt": "2026-12-12",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&q=80",
+    "description": "Official announcement regarding KCET BPharm Admit Card 2026 (Out on Aug 13): Check Hall Ticket Date & Steps to Download. Students are advised to log into the official examination portal to verify their admission status, review cutoff schedules, and complete required procedures.",
+    "eligibility": "Qualified entrance exam candidates with valid Plus Two / Intermediate academic records.",
+    "applyLink": "",
+    "courses": [
+      "B.Tech",
+      "B.E"
+    ],
+    "state": "Karnataka"
+  },
+  {
     "id": 2612111664,
     "icon": "🎓",
     "color": "#1B6CA8",
